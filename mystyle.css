@@ -1,0 +1,28 @@
+body {
+    background-color: #f7f6f2;
+    color: #262928;
+}
+
+h1 {
+    color: #b54e32;
+}
+
+h2 {
+    background-color: #2f5249;
+    color: #ffffff;
+    padding: 5px;
+}
+
+.formula {
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    color: #2f5249;
+}
+
+p.definition {
+    border: 1px solid #b54e32;
+    padding: 10px;
+}
+
+
