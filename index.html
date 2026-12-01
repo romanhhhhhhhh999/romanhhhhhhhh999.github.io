@@ -2,49 +2,299 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Примеры оформления текста: аршинов роман</title>
-    <!-- Пункт 2: Подключение стилевого файла -->
-    <link rel="stylesheet" href="mystyle.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CakeHub — Авторская кондитерская</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Примеры оформления текста</h1>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Cake<span>Hub</span></div>
+            <nav class="nav">
+                <a href="#cakes">Торты</a>
+                <a href="#cupcakes">Кексы и эклеры</a>
+                <a href="#cheesecakes">Чизкейки</a>
+            </nav>
+        </div>
+    </header>
 
-    <h2>Сети типа &laquo;клиент-сервер&raquo;</h2>
+    <section class="hero">
+        <div class="container">
+            <span class="badge">Свежая выпечка каждый день</span>
+            <h1>Авторские десерты с идеальным балансом вкуса</h1>
+            <p>Натуральные сливки, бельгийский шоколад и свежие ягоды. Выбирайте любимые сладости с прозрачным составом и КБЖУ.</p>
+        </div>
+    </section>
 
-    <p>Часто при организации связи между двумя компьютерами за одним компьютером закрепляется роль поставщика ресурсов (программ, данных и&nbsp;т.д.), а&nbsp;за другим&nbsp;&mdash; роль пользователя этих ресурсов. В&nbsp;этом случае первый компьютер называется сервером, а&nbsp;второй&nbsp;&mdash; клиентом или рабочей станцией.</p>
+    <main class="container">
 
-    <!-- Пункт 6: Класс definition для абзацев с определениями -->
-    <p class="definition"><dfn>Сервер</dfn> (англ. <em>serve</em>&nbsp;&mdash; обслуживать)&nbsp;&mdash; это высокопроизводительный компьютер с&nbsp;большим объёмом внешней памяти, который обеспечивает обслуживание других компьютеров путем управления распределением дорогостоящих ресурсов совместного пользования (программ, данных и&nbsp;периферийного оборудования).</p>
+        <section id="cakes" class="menu-section">
+            <h2 class="section-title">Авторские торты</h2>
+            <div class="products-grid">
 
-    <p class="definition"><dfn>Клиент</dfn> (англ. <em>client</em>)&nbsp;&mdash; любой компьютер, имеющий доступ к&nbsp;услугам сервера. Клиентом также называют прикладную программу, которая от&nbsp;имени пользователя получает услуги сервера. Соответственно, программное обеспечение, которое позволяет компьютеру предоставлять услуги другому компьютеру, называют сервером&nbsp;&mdash; так же, как и&nbsp;сам компьютер.</p>
+                <article class="product-card">
+                    <div class="img-box">
+                        <span class="tag">Хит продаж</span>
+                        <img src="images/cake-red-velvet.jpg" alt="Торт Красный бархат">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.5 кг • Бисквитный</div>
+                        <h3>Красный бархат</h3>
+                        <p class="desc">Влажные бархатные коржи с легкой шоколадной ноткой, нежный крем-чиз на сливках и прослойка из свежей малины.</p>
+                        <div class="kbju">
+                            <span><strong>345</strong> ккал</span>
+                            <span>Б: <strong>5.2</strong></span>
+                            <span>Ж: <strong>19.8</strong></span>
+                            <span>У: <strong>36.4</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 890 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <h2>Математические формулы</h2>
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cake-honey.jpg" alt="Торт Медовик">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.4 кг • Медовый</div>
+                        <h3>Медовик с карамелью</h3>
+                        <p class="desc">Десять тонких медовых коржей, пропитанных заварным сметанно-сливочным кремом с добавлением соленой карамели.</p>
+                        <div class="kbju">
+                            <span><strong>378</strong> ккал</span>
+                            <span>Б: <strong>6.1</strong></span>
+                            <span>Ж: <strong>18.5</strong></span>
+                            <span>У: <strong>46.2</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 450 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <p>Пифагор доказал связь сторон в&nbsp;прямоугольном треугольнике:</p>
-    <!-- Пункт 5: Класс formula для формул и переменных -->
-    <p class="formula">a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>,</p>
-    <p>где <span class="formula">a</span> и&nbsp;<span class="formula">b</span>&nbsp;&mdash; длины двух катетов, а&nbsp;<span class="formula">c</span>&nbsp;&mdash; длина гипотенузы прямоугольного треугольника.</p>
+                <article class="product-card">
+                    <div class="img-box">
+                        <span class="tag">Новинка</span>
+                        <img src="images/cake-pistachio.jpg" alt="Торт Фисташка-малина">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.6 кг • Муссовый</div>
+                        <h3>Фисташка-малина</h3>
+                        <p class="desc">Воздушный мусс на основе иранской фисташковой пасты, хрустящий слой с белым шоколадом и яркое малиновое конфи.</p>
+                        <div class="kbju">
+                            <span><strong>320</strong> ккал</span>
+                            <span>Б: <strong>6.8</strong></span>
+                            <span>Ж: <strong>21.0</strong></span>
+                            <span>У: <strong>26.5</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">3 290 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <p>Разность кубов чисел может быть представлена в&nbsp;виде:</p>
-    <p class="formula">a<sup>3</sup> &minus; b<sup>3</sup> = (a &minus; b)(a<sup>2</sup> + ab + b<sup>2</sup>).</p>
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cake-chocolate.jpg" alt="Торт Три шоколада">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.5 кг • Муссовый</div>
+                        <h3>Три шоколада</h3>
+                        <p class="desc">Шоколадный брауни в основании и три нежнейших слоя мусса из темного, молочного и белого бельгийского шоколада.</p>
+                        <div class="kbju">
+                            <span><strong>395</strong> ккал</span>
+                            <span>Б: <strong>5.5</strong></span>
+                            <span>Ж: <strong>25.4</strong></span>
+                            <span>У: <strong>35.8</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">3 100 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <h2>Химические формулы</h2>
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cake-napoleon.jpg" alt="Торт Наполеон">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.3 кг • Слоеный</div>
+                        <h3>Наполеон с ванилью</h3>
+                        <p class="desc">Хрустящие слоеные коржи с классическим заварным кремом «Пломбир» на натуральной бурбонской ванили и свежей голубикой.</p>
+                        <div class="kbju">
+                            <span><strong>410</strong> ккал</span>
+                            <span>Б: <strong>5.9</strong></span>
+                            <span>Ж: <strong>24.1</strong></span>
+                            <span>У: <strong>42.0</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 650 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <p>Вода получается в&nbsp;результате окисления водорода по&nbsp;уравнению:</p>
-    <p class="formula">2H<sub>2</sub> + O<sub>2</sub> = 2H<sub>2</sub>O.</p>
+                <article class="product-card">
+                    <div class="img-box">
+                        <span class="tag">Без сахара</span>
+                        <img src="images/cake-blueberry.jpg" alt="Торт Черничный йогурт">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.4 кг • Бисквитно-муссовый</div>
+                        <h3>Черничный йогурт</h3>
+                        <p class="desc">Легкий миндальный бисквит, воздушный греческий йогурт и пюре лесной черники без добавления белого сахара.</p>
+                        <div class="kbju">
+                            <span><strong>235</strong> ккал</span>
+                            <span>Б: <strong>7.4</strong></span>
+                            <span>Ж: <strong>11.2</strong></span>
+                            <span>У: <strong>25.9</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 990 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
 
-    <h2>Текст программы</h2>
+            </div>
+        </section>
 
-    <pre>
-program qq;
-var <span class="formula">a</span>, <span class="formula">b</span>: Integer;
-begin
-  writeln('Введите два числа');
-  read(<span class="formula">a</span>, <span class="formula">b</span>);
-  writeln(<span class="formula">a</span>, '+', <span class="formula">b</span>, '=', <span class="formula">a</span> + <span class="formula">b</span>);
-end.
-    </pre>
+        <section id="cupcakes" class="menu-section">
+            <h2 class="section-title">Кексы и эклеры</h2>
+            <div class="products-grid">
+
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cupcake-lemon.jpg" alt="Лимонные кексы">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Набор 4 шт. (360 г) • Кексы</div>
+                        <h3>Лимонные кексы с меренгой</h3>
+                        <p class="desc">Рассыпчатые ванильные кексы с кисло-сладким лимонным курдом внутри и шапочкой из обожженной итальянской меренги.</p>
+                        <div class="kbju">
+                            <span><strong>315</strong> ккал</span>
+                            <span>Б: <strong>4.8</strong></span>
+                            <span>Ж: <strong>13.6</strong></span>
+                            <span>У: <strong>43.1</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">890 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cupcake-cherry.jpg" alt="Шоколадные кексы">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Набор 4 шт. (400 г) • Кексы</div>
+                        <h3>Шоколадные кексы с вишней</h3>
+                        <p class="desc">Насыщенное какао-тесто с кусочками темного шоколада, пряной вишневой начинкой и шапочкой из шоколадного ганаша.</p>Ы
+                        <div class="kbju">
+                            <span><strong>365</strong> ккал</span>
+                            <span>Б: <strong>5.7</strong></span>
+                            <span>Ж: <strong>18.9</strong></span>
+                            <span>У: <strong>42.8</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">950 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="img-box">
+                        <span class="tag">Выбор гостей</span>
+                        <img src="images/eclairs-berry.jpg" alt="Набор эклеров">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Набор 5 шт. (350 г) • Заварные</div>
+                        <h3>Эклеры «Ягодный микс»</h3>
+                        <p class="desc">Тонкое заварное тесто с нежным ванильно-сливочным кремом, глазурью из розового шоколада Ruby и сублимированной малиной.</p>
+                        <div class="kbju">
+                            <span><strong>298</strong> ккал</span>
+                            <span>Б: <strong>6.3</strong></span>
+                            <span>Ж: <strong>16.7</strong></span>
+                            <span>У: <strong>30.4</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">1 150 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Секция с чизкейками -->
+        <section id="cheesecakes" class="menu-section">
+            <h2 class="section-title">Нежные чизкейки</h2>
+            <div class="products-grid">
+
+                <article class="product-card">
+                    <div class="img-box">
+                        <span class="tag">Классика</span>
+                        <img src="images/cheesecake-ny.jpg" alt="Чизкейк Нью-Йорк">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.2 кг • Выпечной</div>
+                        <h3>Чизкейк Нью-Йорк</h3>
+                        <p class="desc">Эталонный сливочный чизкейк из творожного сыра Cremette на хрустящей песочной основе из домашнего сахарного печенья.</p>
+                        <div class="kbju">
+                            <span><strong>332</strong> ккал</span>
+                            <span>Б: <strong>6.5</strong></span>
+                            <span>Ж: <strong>22.4</strong></span>
+                            <span>У: <strong>25.8</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 390 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="img-box">
+                        <img src="images/cheesecake-basque.jpg" alt="Чизкейк Сан-Себастьян">
+                    </div>
+                    <div class="product-info">
+                        <div class="meta">Вес: 1.1 кг • Баскский</div>
+                        <h3>Чизкейк Сан-Себастьян</h3>
+                        <p class="desc">Знаменитый баскский чизкейк без песочной основы с румяной карамелизированной корочкой и тающей кремовой серединкой.</p>
+                        <div class="kbju">
+                            <span><strong>348</strong> ккал</span>
+                            <span>Б: <strong>7.1</strong></span>
+                            <span>Ж: <strong>24.9</strong></span>
+                            <span>У: <strong>23.6</strong></span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="price">2 590 ₽</span>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Кондитерская CakeHub </p>
+        </div>
+    </footer>
 
 </body>
 </html>
+
