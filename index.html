@@ -523,7 +523,7 @@
         });
     }
 
-        if (orderForm) {
+           if (orderForm) {
         orderForm.addEventListener('submit', async (e) => {
             e.preventDefault();
 
@@ -542,7 +542,7 @@
                 total += item.price * item.qty;
             });
 
-            // Чистим спецсимволы для Markdown
+            // Экранируем спецсимволы, чтобы Telegram не ругался на разметку Markdown
             const cleanName = name.replace(/[_*`\[]/g, '\\$&');
             const cleanPhone = phone.replace(/[_*`\[]/g, '\\$&');
             const cleanComment = comment.replace(/[_*`\[]/g, '\\$&');
@@ -565,27 +565,26 @@
                 formData.append('caption', caption);
                 formData.append('parse_mode', 'Markdown');
 
-                // Прямые ссылки без лишних baseUrl переменных
+                // ПРЯМЫЕ АДРЕСА С АПИ И БОТОМ БЕЗ ОШИБОК
                 if (file) {
                     if (file.type.startsWith('image/')) {
                         formData.append('photo', file);
-                        response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`, { 
-                            method: 'POST', 
-                            body: formData 
+                        response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`, {
+                            method: 'POST',
+                            body: formData
                         });
                     } else {
                         formData.append('document', file);
-                        response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendDocument`, { 
-                            method: 'POST', 
-                            body: formData 
+                        response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendDocument`, {
+                            method: 'POST',
+                            body: formData
                         });
                     }
                 } else {
-                    // Передаем текст в параметр text, если файла нет
                     formData.append('text', caption);
-                    response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, { 
-                        method: 'POST', 
-                        body: formData 
+                    response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                        method: 'POST',
+                        body: formData
                     });
                 }
 
@@ -600,7 +599,7 @@
                     alert(`Ошибка Telegram: ${errData.description || 'Неизвестная ошибка'}`);
                 }
             } catch (error) {
-                alert('Произошла сетевая ошибка. Проверь работу VPN или интернет-соединение.');
+                alert('Произошла сетевая ошибка. Проверьте работу интернета или VPN.');
                 console.error(error);
             } finally {
                 submitBtn.disabled = false;
